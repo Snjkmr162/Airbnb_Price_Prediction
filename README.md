@@ -3,14 +3,6 @@
 This project leverages machine learning to **predict Airbnb listing prices** for New York City using over **102,600 listings**.  
 
 
-## 📌 Overview
-The project helps Airbnb hosts set competitive prices by:
-- Cleaning and preprocessing raw Airbnb data
-- Performing EDA to identify trends (popular neighborhoods, price distributions)
-- Building and comparing multiple models: Linear Regression, Ridge, Lasso, Random Forest, and Neural Network
-- Identifying the most accurate model for price prediction (Random Forest Regressor, R² ≈ **0.997**)
-
-
 
 ## 📌 Problem Statement
 The homestay market thrives on competitive pricing. Overpricing reduces bookings, while underpricing lowers returns.  
